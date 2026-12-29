@@ -29,8 +29,8 @@ The Mac build is not yet notarized by Apple, so the first time you open it macOS
 
 
 **Run models on your own computer**
-- Local engines: **Ollama** and **llama.cpp**.
-- Browse and download models from Ollama and Hugging Face, or use a GGUF file you already have.
+- Local engines: **llama.cpp** and **vLLM**.
+- Browse and download models from Hugging Face, or use a GGUF file you already have.
 - Each model shows its maker, where it comes from, and what it can do (chat, code, vision, tools, languages, context size, licence), taken only from the model's own card. Nothing is guessed.
 - A speed test shows time to first token and tokens per second on your computer.
 
@@ -48,7 +48,7 @@ The Mac build is not yet notarized by Apple, so the first time you open it macOS
 
 **Keep an eye on your computer**
 - System Information shows CPU, memory, disk, temperatures, and how much room you have for a model.
-- One place to update the app, Ollama and llama.cpp. App updates are checked against the published SHA-256 before anything is opened.
+- One place to update the app and llama.cpp. App updates are checked against the published SHA-256 before anything is opened.
 
 
 **Skills**
